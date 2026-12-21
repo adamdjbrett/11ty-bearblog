@@ -24,7 +24,7 @@ npm install
 npm run dev
 ```
 
-The source lives in `src/` and the built site is written to `dist/`.
+The source lives in `src/` and the built site is written to `_site/`.
 
 ## Build
 

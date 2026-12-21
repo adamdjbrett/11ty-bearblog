@@ -39,14 +39,14 @@ jobs:
 
       - name: Verify build output
         run: |
-          if [ ! -d dist ]; then
-            echo "dist directory missing after build" >&2
+          if [ ! -d _site ]; then
+            echo "_site directory missing after build" >&2
             exit 1
           fi
-          ls -1 dist | head -n 20
+          ls -1 _site | head -n 20
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
           name: eleventy-site
-          path: dist
+          path: _site

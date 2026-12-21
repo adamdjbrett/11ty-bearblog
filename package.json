@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "build": "eleventy",
-    "dev": "eleventy --serve",
+    "dev": "eleventy --serve --port=8080",
     "test": "npm run build"
   },
   "engines": {

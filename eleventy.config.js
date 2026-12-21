@@ -114,4 +114,7 @@ export default async function (eleventyConfig) {
 	});
 }
 
-export const config = baselineConfig;
+export const config = {
+	...baselineConfig,
+	dir: { ...baselineConfig.dir, input: 'src', output: '_site' }
+};
